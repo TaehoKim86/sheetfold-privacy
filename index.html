@@ -28,14 +28,15 @@
 <nav><a href="#en">English</a><a href="#ko">한국어</a></nav>
 <section id="en" lang="en">
 <h1>Sheetfold Privacy Policy</h1>
-<p><strong>Effective date: December 14, 2026</strong></p>
+<p><strong>Effective date: December 14, 2026</strong> (usage statistics added)</p>
 <p>Sheetfold ("the app") is a document scanner app provided by mgchild ("the developer"). This policy explains what information the app handles and where it is stored.</p>
 <h2>1. Summary</h2>
 <ul>
 <li>The app does not require sign-up or sign-in.</li>
 <li>Scanned documents, images and recognized text are <strong>stored only on your device</strong> and are never sent to the developer. The developer does not operate any servers.</li>
-<li>The app contains no ads, analytics or tracking.</li>
-<li>The developer does not collect, sell or share your personal information.</li>
+<li>The app contains no ads and does not use the advertising ID.</li>
+<li>Anonymous usage statistics are sent to Google Analytics (Firebase) <strong>only if you allow it</strong> (section 5-1). If you don't, nothing is sent.</li>
+<li>The developer does not sell your personal information or share it with third parties for advertising.</li>
 </ul>
 <h2>2. Information the app handles</h2>
 <table>
@@ -75,7 +76,7 @@
 <li><strong>Camera</strong>: Documents are captured in the Google Play services document scanner. Captured images are processed on the device and returned to the app. The app itself does not request the camera permission.</li>
 <li><strong>Photo picker</strong>: Importing from the gallery uses the Android system photo picker. The app can access only the images you select.</li>
 <li><strong>Storage (Android 9 and below only)</strong>: Requested only to save a PDF to the Downloads folder. It is not requested on Android 10 or later.</li>
-<li><strong>Internet</strong>: Used by Google Play services to download the document scanner and text recognition language models the first time they are used. The app does not send your documents or images over the internet.</li>
+<li><strong>Internet</strong>: Used by Google Play services to download the document scanner and text recognition language models the first time they are used, and to send usage statistics if you allowed it. The app does not send your documents or images over the internet.</li>
 </ul>
 <h2>4. Sharing</h2>
 <p>When you tap "Share", the Android share sheet opens and the file or text is sent to the app you choose (for example email, messaging or cloud storage). After that, the receiving app's privacy policy applies.</p>
@@ -84,12 +85,46 @@
 <p>Google may collect diagnostic information such as device information (manufacturer, model, OS version), app information and performance metrics to provide and improve these features. This information is handled under Google's policies.
 - Google Privacy Policy: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 - ML Kit data disclosure: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+<h2>5-1. Usage statistics (Google Analytics for Firebase)</h2>
+<p>On first launch the app asks whether to share usage statistics. <strong>Only if you allow it</strong>, the information below is sent to Google Analytics for Firebase. You can turn this off or on at any time with "Share usage statistics" in the menu at the top right of the app; turning it off also resets the statistics identifier stored on your device.</p>
+<table>
+<thead>
+<tr>
+<th>Collected</th>
+<th>Examples</th>
+<th>Purpose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Screen views and feature-use events</td>
+<td>Opening the home or document screen, tapping scan or import, saving or sharing a PDF, running text recognition (language set, page count), applying a filter</td>
+<td>Understanding which features are used, to improve the app and decide its layout</td>
+</tr>
+<tr>
+<td>App instance ID (a random identifier created for each installation)</td>
+<td>—</td>
+<td>Counting users and return visits</td>
+</tr>
+<tr>
+<td>Device and app information</td>
+<td>Device model, OS version, app version, language, approximate country (derived from IP; the IP address itself is not stored)</td>
+<td>Grouping statistics</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>Document images, document and folder names, and recognized text are <strong>never sent</strong>.</li>
+<li>The advertising ID (AAID) is not collected, and ad storage and ad personalization signals are always set to "denied".</li>
+<li>Statistics are stored in a Google Analytics property that only the developer can view and are deleted under Google's retention settings (up to 14 months).</li>
+<li>How Google uses this data: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
 <h2>6. Device backup</h2>
 <p>If Android Auto Backup is turned on, the app's document data may be included in your Google account backup, depending on your device settings. This backup is stored in your Google account and the developer cannot access it. You can turn backup off in Settings → Google → Backup.</p>
 <h2>7. Children</h2>
 <p>The app is not directed at children under 13 and does not knowingly collect personal information from children.</p>
 <h2>8. Your rights</h2>
-<p>The developer does not hold any of your personal information, so there is no stored data to access, correct or delete. You can delete the app's data at any time by deleting documents in the app or uninstalling it.</p>
+<p>The developer does not hold personally identifying information such as your name or email. Usage statistics are keyed only to a random app instance ID; turning off "Share usage statistics" in the app menu stops collection and resets that identifier. You can delete the app's data at any time by deleting documents in the app or uninstalling it. For any other request, email the address below.</p>
 <h2>9. Contact</h2>
 <ul>
 <li>Name: mgchild</li>
@@ -100,14 +135,15 @@
 </section>
 <section id="ko" lang="ko">
 <h1>Sheetfold 개인정보처리방침</h1>
-<p><strong>시행일: 2026년 12월 14일</strong></p>
+<p><strong>시행일: 2026년 12월 14일</strong> (사용 통계 항목 추가)</p>
 <p>Sheetfold(이하 "앱")는 mgchild(이하 "개발자")가 제공하는 문서 스캐너 앱입니다. 이 방침은 앱이 어떤 정보를 다루는지, 그리고 그 정보가 어디에 저장되는지 설명합니다.</p>
 <h2>1. 요약</h2>
 <ul>
 <li>앱은 회원가입이나 로그인을 요구하지 않습니다.</li>
 <li>스캔한 문서, 이미지, 인식한 텍스트는 <strong>사용자의 기기 안에만 저장</strong>되며 개발자의 서버로 전송되지 않습니다. 개발자는 서버를 운영하지 않습니다.</li>
-<li>앱에는 광고, 분석 도구, 추적 기능이 없습니다.</li>
-<li>개발자는 사용자의 개인정보를 수집하거나, 판매하거나, 제3자에게 제공하지 않습니다.</li>
+<li>앱에는 광고가 없고, 광고 ID를 사용하지 않습니다.</li>
+<li>사용자가 <strong>동의한 경우에만</strong> Google Analytics(Firebase)로 익명 사용 통계를 보냅니다(5-1항). 동의하지 않으면 보내지 않습니다.</li>
+<li>개발자는 사용자의 개인정보를 판매하거나 광고 목적으로 제3자에게 제공하지 않습니다.</li>
 </ul>
 <h2>2. 앱이 다루는 정보와 저장 위치</h2>
 <table>
@@ -147,7 +183,7 @@
 <li><strong>카메라</strong>: 문서 촬영은 Google Play 서비스의 문서 스캐너 화면에서 이루어집니다. 촬영한 이미지는 기기 안에서 처리된 뒤 앱으로 전달됩니다. 앱 자체는 카메라 권한을 요청하지 않습니다.</li>
 <li><strong>사진 선택</strong>: 갤러리에서 가져오기는 Android 시스템 사진 선택 도구를 사용합니다. 앱은 사용자가 고른 이미지에만 접근하며, 다른 사진이나 앨범 전체에는 접근하지 않습니다.</li>
 <li><strong>저장소(Android 9 이하만 해당)</strong>: PDF를 다운로드 폴더에 저장할 때만 요청합니다. Android 10 이상에서는 이 권한을 요청하지 않습니다.</li>
-<li><strong>인터넷</strong>: Google Play 서비스가 문서 스캐너와 텍스트 인식 언어 모델을 처음 사용할 때 내려받는 데 쓰입니다. 앱은 인터넷으로 문서나 이미지를 보내지 않습니다.</li>
+<li><strong>인터넷</strong>: Google Play 서비스가 문서 스캐너와 텍스트 인식 언어 모델을 처음 사용할 때 내려받는 데, 그리고 사용자가 동의한 경우 사용 통계를 보내는 데 쓰입니다. 앱은 인터넷으로 문서나 이미지를 보내지 않습니다.</li>
 </ul>
 <h2>4. 공유</h2>
 <p>사용자가 "공유"를 누르면 Android 공유 화면이 열리고, 사용자가 고른 앱(예: 메일, 메신저, 클라우드 저장소)으로 파일이나 텍스트가 전달됩니다. 전달된 이후의 처리는 해당 앱의 개인정보처리방침을 따릅니다.</p>
@@ -156,12 +192,46 @@
 <p>다만 Google은 기능 제공과 품질 개선을 위해 기기 정보(제조사, 모델, OS 버전), 앱 정보, 성능 지표 같은 진단 정보를 수집할 수 있습니다. 이 정보는 Google의 정책에 따라 처리됩니다.
 - Google 개인정보처리방침: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>
 - ML Kit 데이터 공개: <a href="https://developers.google.com/ml-kit/android-data-disclosure">https://developers.google.com/ml-kit/android-data-disclosure</a></p>
+<h2>5-1. 사용 통계(Google Analytics for Firebase)</h2>
+<p>앱을 처음 실행하면 사용 통계를 보낼지 묻습니다. <strong>허용한 경우에만</strong> 아래 정보가 Google Analytics for Firebase로 전송됩니다. 동의는 앱 오른쪽 위 메뉴의 "사용 통계 보내기"에서 언제든 끄거나 켤 수 있으며, 끄면 기기에 저장된 통계 식별자도 초기화됩니다.</p>
+<table>
+<thead>
+<tr>
+<th>수집 항목</th>
+<th>예시</th>
+<th>목적</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>화면 이동과 기능 사용 이벤트</td>
+<td>홈·문서 화면 열기, 스캔·가져오기 버튼 누름, PDF 저장·공유, 텍스트 인식 실행(언어 종류, 페이지 수), 필터 적용</td>
+<td>어떤 기능이 많이 쓰이는지 파악해 앱을 개선하고 화면 구성을 정하기 위함</td>
+</tr>
+<tr>
+<td>앱 인스턴스 ID(앱 설치마다 무작위로 만들어지는 식별자)</td>
+<td>—</td>
+<td>사용자 수와 재방문 집계</td>
+</tr>
+<tr>
+<td>기기·앱 정보</td>
+<td>기기 모델, OS 버전, 앱 버전, 언어, 대략적 국가(IP로 추정, IP 자체는 저장되지 않음)</td>
+<td>통계 분류</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li>문서 이미지, 문서·폴더 이름, 인식한 텍스트는 <strong>절대 전송하지 않습니다</strong>.</li>
+<li>광고 ID(AAID)는 수집하지 않으며, 광고 저장·광고 개인화 신호는 항상 "거부"로 설정됩니다.</li>
+<li>통계는 개발자만 볼 수 있는 Google Analytics 속성에 저장되며, Google의 기본 보관 기간(최대 14개월)에 따라 삭제됩니다.</li>
+<li>Google의 데이터 처리 방식: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a></li>
+</ul>
 <h2>6. 기기 백업</h2>
 <p>Android의 자동 백업이 켜져 있으면, 앱의 문서 데이터가 기기 설정에 따라 사용자의 Google 계정 백업에 포함될 수 있습니다. 이 백업은 사용자의 Google 계정에 저장되며 개발자는 접근할 수 없습니다. 백업은 기기의 설정 → Google → 백업에서 끌 수 있습니다.</p>
 <h2>7. 아동의 개인정보</h2>
 <p>앱은 13세 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 알고서 수집하지 않습니다.</p>
 <h2>8. 이용자의 권리</h2>
-<p>개발자는 이용자의 개인정보를 보관하지 않으므로 열람, 정정, 삭제를 요청할 대상 정보가 없습니다. 앱 안의 데이터는 앱에서 직접 삭제하거나 앱을 삭제해 언제든 지울 수 있습니다.</p>
+<p>개발자는 이름, 이메일 같은 개인 식별 정보를 보관하지 않습니다. 사용 통계는 무작위 앱 인스턴스 ID로만 구분되므로, 앱 메뉴에서 "사용 통계 보내기"를 끄면 수집이 멈추고 기기의 식별자가 초기화됩니다. 앱 안의 데이터는 앱에서 직접 삭제하거나 앱을 삭제해 언제든 지울 수 있습니다. 그 밖의 요청은 아래 이메일로 보내 주세요.</p>
 <h2>9. 개인정보 보호책임자 및 문의</h2>
 <ul>
 <li>성명: mgchild</li>
